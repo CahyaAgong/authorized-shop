@@ -1,0 +1,39 @@
+{
+  "site": {
+    "title": "Bookworm Next | Personal Blog Theme",
+    "base_url": "/",
+    "favicon": "/images/favicon.png",
+    "logo": "",
+    "_logo": "/images/logo.png",
+    "logo_width": "200",
+    "logo_height": "34",
+    "logo_text": "HP Authorized Distributor",
+    "_logo_text": "Bookworm Light",
+    "greeting": "Selamat datang di CV. Afciptasemangat",
+    "description": "Kami menyediakan produk-produk resmi HP (Hewlett-Packard) seperti laptop, printer, tinta original, PC desktop, dan aksesori, lengkap dengan garansi resmi dan harga terbaik.",
+    "why_us": "Kenapa Belanja di Kami?",
+    "why_us_content": ["Produk 100% ORI & BERGARANSI RESMI", "Pengiriman cepat & aman", "Reseller & dropship welcome", "Bisa COD / Bayar di tempat", "Customer Service ramah & siap bantu"],
+    "service_n_shipping": "Layanan & Pengiriman",
+    "service_n_shipping_content": ["Packing aman + bubble wrap", "Kirim via JNE, J&T, SiCepat, AnterAja", "Pengiriman setiap hari kerja", "Gratis ongkir (syarat & ketentuan berlaku)"]
+  },
+
+  "settings": {
+    "pagination": 3,
+    "summary_length": 200,
+    "blog_folder": "posts",
+    "product_folder": "products"
+  },
+
+  "params": {
+    "tag_manager_id": "",
+    "contact_form_action": "#",
+    "copyright": "Copyright © 2025 HP Authorized Distributor",
+    "_copyright": "Copyright © 2022 a theme by [themefisher](https://themefisher.com)"
+  },
+
+  "metadata": {
+    "meta_author": "Themefisher",
+    "meta_image": "/images/og-image.png",
+    "meta_description": "Next Boilerplate"
+  }
+}
