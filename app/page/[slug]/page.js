@@ -19,7 +19,7 @@ const BlogPagination = async ({ params }) => {
 
   return (
     <>
-      <SeoMeta title="Blog Pagination" />
+      <SeoMeta title="HP Authorized Distributor" />
       <section className="section">
         <div className="container">
           <Posts className="mb-16" posts={posts} authors={[]} />
